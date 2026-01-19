@@ -27,7 +27,6 @@ const AuraButton = ({ title, onPress, style, textStyle }) => {
     outputRange: [0, -6], 
   }); 
 
-  // merge user style and propagate borderRadius if present
   const flat = StyleSheet.flatten(style) || {};
   const borderRadius = flat.borderRadius;
 

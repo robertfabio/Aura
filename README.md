@@ -1,50 +1,38 @@
-# Welcome to your Expo app 👋
+# Aura (Projeto de Estudo)
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Este é um projeto de estudo em React Native/Expo. A intenção é aprender e testar ideias, por isso você vai encontrar código bagunçado, rascunhos e coisas que podem não fazer muito sentido ainda.
 
-## Get started
+## Sobre
 
-1. Install dependencies
+- Estrutura, nomes de arquivos e componentes podem mudar a qualquer momento.
+- Há experimentos com geolocalização, navegação e componentes customizados.
+- Commits podem conter testes rápidos e código temporário.
+- Testando a velocidade do MMKV, que utiliza nitro modules para usufruir do código em C++.
+- Usando FlashList para substituir a FlatList que é mal otimizada.
 
+## Como rodar
+
+1. Instale as dependências:
    ```bash
-   npm install
+   npm i
    ```
-
-2. Start the app
-
+2. Inicie o app:
    ```bash
-   npx expo start
+   npm run android (nitro modules não rodava em expo go)
    ```
+3. Conecte o emulador ou dispositivo por usb.
 
-In the output, you'll find options to open the app in a
+## Componentes
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+- AuraButton -> Inspirado no duolingo, possui animação de pressIn, pressOut e camadas de cor.
+- AuraTabBar -> Inspirada no nubank, tabs fluantes com animação suave e icones personalizados de acordo com o intuito do app.
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+## Tecnologias
 
-## Get a fresh project
+- React Native
+- Expo (Location, Linking)
+- Expo Router
+- MMKV (Nitro Modules) -> Substituindo o AsyncStorage
+- FlashList
 
-When you're ready, run:
-
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+Sinta-se à vontade para explorar, ajustar e remover o que não fizer sentido. O objetivo é aprender praticando.
